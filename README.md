@@ -1,0 +1,1 @@
+This program calculates the zero-age main sequence (ZAMS) structure of a 2.0 M_sun star. It was created as part of the course: AS.171.611.01.SP26 (Stellar Structure and Evolution) at Johns Hopkins University.
